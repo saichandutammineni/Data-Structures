@@ -172,6 +172,7 @@
 | [0403-frog-jump](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0403-frog-jump) |
 | [0413-arithmetic-slices](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0427-construct-quad-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0427-construct-quad-tree) |
 | [0435-non-overlapping-intervals](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0436-find-right-interval](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0436-find-right-interval) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -621,6 +622,7 @@
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0427-construct-quad-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0427-construct-quad-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0938-range-sum-of-bst](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0938-range-sum-of-bst) |
@@ -686,6 +688,7 @@
 | [0221-maximal-square](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0221-maximal-square) |
 | [0289-game-of-life](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0289-game-of-life) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0427-construct-quad-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0427-construct-quad-tree) |
 | [0498-diagonal-traverse](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0498-diagonal-traverse) |
 | [0931-minimum-falling-path-sum](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0994-rotting-oranges) |
@@ -790,6 +793,7 @@
 | [0053-maximum-subarray](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0148-sort-list) |
 | [0347-top-k-frequent-elements](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0427-construct-quad-tree) |
 | [0912-sort-an-array](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
