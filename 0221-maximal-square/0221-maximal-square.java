@@ -28,6 +28,9 @@ class Solution {
                 if(matrix[i][j]=='1'){
                     max=Math.max(max, solve(dp, i, j, matrix));
                 }
+                else{
+                    dp[i][j]=0;
+                }
             }
         }
         
