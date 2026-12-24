@@ -515,6 +515,7 @@
 | [0096-unique-binary-search-trees](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0096-unique-binary-search-trees) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0233-number-of-digit-one](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0233-number-of-digit-one) |
+| [0263-ugly-number](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
