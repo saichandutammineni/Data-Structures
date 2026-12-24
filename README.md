@@ -255,6 +255,7 @@
 | [2952-minimum-number-of-coins-to-be-added](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2952-minimum-number-of-coins-to-be-added) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/saichandutammineni/DSA-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
+| [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/saichandutammineni/DSA-Solutions/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -608,6 +609,7 @@
 | [1268-search-suggestions-system](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1268-search-suggestions-system) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2563-count-the-number-of-fair-pairs) |
+| [4053-minimum-operations-to-make-every-element-palindromic](https://github.com/saichandutammineni/DSA-Solutions/tree/master/4053-minimum-operations-to-make-every-element-palindromic) |
 ## String Matching
 |  |
 | ------- |
