@@ -70,6 +70,7 @@
 | [0752-open-the-lock](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0752-open-the-lock) |
 | [0953-verifying-an-alien-dictionary](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0953-verifying-an-alien-dictionary) |
 | [0981-time-based-key-value-store](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0981-time-based-key-value-store) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 | [1048-longest-string-chain](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1048-longest-string-chain) |
 | [1143-longest-common-subsequence](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1143-longest-common-subsequence) |
 | [1268-search-suggestions-system](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1268-search-suggestions-system) |
@@ -378,6 +379,7 @@
 | [0713-subarray-product-less-than-k](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0904-fruit-into-baskets](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0904-fruit-into-baskets) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 ## Linked List
 |  |
 | ------- |
@@ -606,6 +608,7 @@
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [0875-koko-eating-bananas](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0981-time-based-key-value-store) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1268-search-suggestions-system](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1268-search-suggestions-system) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -947,10 +950,12 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0214-shortest-palindrome) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 ## Hash Function
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0214-shortest-palindrome) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 ## Manacher
 |  |
 | ------- |
@@ -959,6 +964,7 @@
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0214-shortest-palindrome) |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
@@ -979,4 +985,20 @@
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
+## Suffix Array
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
+## Suffix Automaton
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
+## Suffix Tree
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
 <!---LeetCode Topics End-->
