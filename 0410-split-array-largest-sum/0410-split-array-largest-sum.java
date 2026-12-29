@@ -48,11 +48,8 @@ class Solution {
     // }
 
     private boolean fitUnder(int[] nums, int maxSum, int k){
-        int sum=0, kcount=0;
+        int sum=0, kcount=1;
         for(int i: nums){
-            // if(i>maxSum){
-            //     return false;
-            // }
             if(sum+i>maxSum){
                 kcount++;
                 sum=i;
@@ -65,11 +62,8 @@ class Solution {
                 sum+=i;
             }
         }
-        if(sum>0) kcount++;
-        if(sum>maxSum){
-            return false;
-        }
-        return kcount<=k;
+
+        return true;
     }
 
     public int splitArray(int[] nums, int k) {
