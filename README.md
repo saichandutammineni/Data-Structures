@@ -536,6 +536,7 @@
 | [0877-stone-game](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0877-stone-game) |
 | [0910-smallest-range-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0910-smallest-range-ii) |
 | [0920-number-of-music-playlists](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0920-number-of-music-playlists) |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1363-largest-multiple-of-three](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1363-largest-multiple-of-three) |
@@ -613,6 +614,7 @@
 | [0875-koko-eating-bananas](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0981-time-based-key-value-store) |
 | [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 | [1268-search-suggestions-system](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1268-search-suggestions-system) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -890,6 +892,7 @@
 | ------- |
 | [0062-unique-paths](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0062-unique-paths) |
 | [0920-number-of-music-playlists](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0920-number-of-music-playlists) |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
 | [1359-count-all-valid-pickup-and-delivery-options](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1359-count-all-valid-pickup-and-delivery-options) |
 | [1641-count-sorted-vowel-strings](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1641-count-sorted-vowel-strings) |
 | [2063-vowels-of-all-substrings](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2063-vowels-of-all-substrings) |
@@ -1006,4 +1009,24 @@
 |  |
 | ------- |
 | [1044-longest-duplicate-substring](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1044-longest-duplicate-substring) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
