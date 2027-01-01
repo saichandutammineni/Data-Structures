@@ -525,6 +525,7 @@
 | [0233-number-of-digit-one](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0233-number-of-digit-one) |
 | [0263-ugly-number](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0263-ugly-number) |
 | [0279-perfect-squares](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [0368-largest-divisible-subset](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0368-largest-divisible-subset) |
@@ -1038,4 +1039,8 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0056-merge-intervals) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
