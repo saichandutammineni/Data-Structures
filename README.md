@@ -110,6 +110,7 @@
 | [0464-can-i-win](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0464-can-i-win) |
 | [0473-matchsticks-to-square](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0473-matchsticks-to-square) |
 | [0491-non-decreasing-subsequences](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0491-non-decreasing-subsequences) |
+| [0672-bulb-switcher-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1601-maximum-number-of-achievable-transfer-requests](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1601-maximum-number-of-achievable-transfer-requests) |
 | [1723-find-minimum-time-to-finish-all-jobs](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1723-find-minimum-time-to-finish-all-jobs) |
@@ -538,6 +539,7 @@
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [0509-fibonacci-number](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0509-fibonacci-number) |
 | [0528-random-pick-with-weight](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0528-random-pick-with-weight) |
+| [0672-bulb-switcher-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0877-stone-game) |
 | [0910-smallest-range-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0910-smallest-range-ii) |
 | [0920-number-of-music-playlists](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0920-number-of-music-playlists) |
@@ -663,6 +665,7 @@
 | [0472-concatenated-words](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0472-concatenated-words) |
 | [0543-diameter-of-binary-tree](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0938-range-sum-of-bst) |
 | [1992-find-all-groups-of-farmland](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2596-check-knight-tour-configuration](https://github.com/saichandutammineni/DSA-Solutions/tree/master/2596-check-knight-tour-configuration) |
@@ -692,6 +695,7 @@
 | [0322-coin-change](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0752-open-the-lock](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0752-open-the-lock) |
 | [0994-rotting-oranges](https://github.com/saichandutammineni/DSA-Solutions/tree/master/0994-rotting-oranges) |
 | [1992-find-all-groups-of-farmland](https://github.com/saichandutammineni/DSA-Solutions/tree/master/1992-find-all-groups-of-farmland) |
